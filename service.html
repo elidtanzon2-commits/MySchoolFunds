@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>MyschoolFunds</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main">
+        <div class="navbar">
+            <div class="icon">
+                <h2 class="logo">MySchoolFunds</h2>
+            </div>
+
+            <div class="menu">
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="#">SERVICE</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                    <li><a href="request.html">REQUEST FUND</a></li>
+                </ul>
+            </div>
+
+            <div class="search">
+                <input class="srch" type="search" name="" placeholder="Type To Text">
+                <a href="#"><button class="btn">Search</search></button></a>
+            </div>
+            <div class="center-container3">
+            <div class="bug">
+                <h1>Report a Bug</h1>
+  <form id="bugReportForm">
+    <label for="category">Bug Category</label>
+    <select id="category" name="category" required>
+      <option value="" disabled selected>Select a category</option>
+      <option value="UI Bug">UI Bug</option>
+      <option value="Functional Bug">Functional Bug</option>
+      <option value="Performance Bug">Performance Bug</option>
+      <option value="Security Bug">Security Bug</option>
+      <option value="Compatibility Bug">Compatibility Bug</option>
+      <option value="Other">Other</option>
+    </select>
+
+    <label for="title">Bug Title</label>
+    <input type="text" id="title" name="title" placeholder="Enter a brief title" required />
+
+    <label for="description">Bug Description</label>
+    <textarea id="description" name="description" rows="4" placeholder="Describe the bug in detail" required></textarea>
+
+    <label for="environment">Environment (e.g., browser, OS, device)</label>
+    <input type="text" id="environment" name="environment" placeholder="Specify technical environment" />
+
+    <label for="steps">Steps to Reproduce</label>
+    <textarea id="steps" name="steps" rows="4" placeholder="List the steps to reproduce the bug" required></textarea>
+
+    <label for="expected">Expected Result</label>
+    <textarea id="expected" name="expected" rows="2" placeholder="What you expected to happen" required></textarea>
+
+    <label for="actual">Actual Result</label>
+    <textarea id="actual" name="actual" rows="2" placeholder="What actually happened" required></textarea>
+
+    <button type="submit">Submit Bug Report</button>
+  </form>
+            </div>
+            </div>
+</body>
+</html>
